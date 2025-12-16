@@ -1,0 +1,67 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="ImageViewer.MainWindow"
+        Title="Image Viewer"
+        Width="800"
+        Height="600"
+        WindowStartupLocation="CenterScreen">
+  <Grid RowDefinitions="Auto,*" Margin="20">
+    <!-- Upload Button -->
+    <Button Grid.Row="0"
+            Content="Upload Image"
+            HorizontalAlignment="Center"
+            Padding="20,10"
+            Margin="0,0,0,20"
+            Click="OnUploadImageClick"
+            FontSize="16"/>
+    
+    <!-- Image Frames Container -->
+    <Grid Grid.Row="1">
+      <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="*"/>
+        <ColumnDefinition Width="*"/>
+      </Grid.ColumnDefinitions>
+      
+      <!-- Left Column -->
+      <StackPanel Grid.Column="0" Spacing="10">
+        <Border BorderBrush="#CCCCCC"
+                BorderThickness="2"
+                Background="#F5F5F5"
+                CornerRadius="5"
+                Height="400">
+          <Image x:Name="LeftImage"
+                 Stretch="Uniform"
+                 HorizontalAlignment="Center"
+                 VerticalAlignment="Center"/>
+        </Border>
+        <Button x:Name="LeftButton"
+                Content="Change Pixels (Continuous)"
+                HorizontalAlignment="Center"
+                Padding="15,8"
+                Click="OnLeftButtonClick"
+                FontSize="14"/>
+      </StackPanel>
+      
+      <!-- Right Column -->
+      <StackPanel Grid.Column="1" Spacing="10" Margin="10,0,0,0">
+        <Border BorderBrush="#CCCCCC"
+                BorderThickness="2"
+                Background="#F5F5F5"
+                CornerRadius="5"
+                Height="400">
+          <Image x:Name="RightImage"
+                 Stretch="Uniform"
+                 HorizontalAlignment="Center"
+                 VerticalAlignment="Center"/>
+        </Border>
+        <Button x:Name="RightButton"
+                Content="Change Pixels (Once)"
+                HorizontalAlignment="Center"
+                Padding="15,8"
+                Click="OnRightButtonClick"
+                FontSize="14"/>
+      </StackPanel>
+    </Grid>
+  </Grid>
+</Window>
+
