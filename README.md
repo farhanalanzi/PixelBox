@@ -1,103 +1,66 @@
-# Image Viewer - Avalonia UI Application
 
-A simple C# desktop application built with .NET 7 and Avalonia UI that allows users to upload and display images in two side-by-side frames with pixelation effects.
+
+# Image Viewer – Avalonia UI App
+
+A simple C# desktop application built with **.NET 7** and **Avalonia UI** that lets users upload and display an image in two side-by-side views with pixelation effects.
 
 ## Features
 
-- Clean and simple UI with two image frames
-- File picker dialog for selecting images (JPG, PNG, etc.)
-- Displays the selected image in both frames simultaneously
-- Pixelation effects:
-  - Left button: Continuous pixelation (start/stop)
-  - Right button: Single pixelation effect per click
-- Fully compatible with macOS
+* Simple UI with two image panels
+* Upload images (JPG, PNG, etc.)
+* Image appears in both panels simultaneously
+* Pixelation effects:
+
+  * **Left button:** Start/stop continuous pixelation
+  * **Right button:** Apply pixelation once
+* Works on **macOS**
 
 ## Requirements
 
-- .NET 7 SDK or later
-- macOS (tested on macOS)
+* .NET 7 SDK or later
+* macOS
 
-## كيفية تشغيل المشروع (How to Run the Project)
+## How to Run
 
-### الطريقة الأولى: من Terminal (الأسهل)
+### Using Terminal
 
-1. **افتح Terminal** (Terminal.app على Mac)
+```bash
 
-2. **انتقل إلى مجلد المشروع:**
-   ```bash
-   cd /Users/farhan/Desktop/CCC
-   ```
+dotnet run
+```
 
-3. **استعادة المكتبات (اختياري - عادة يتم تلقائياً):**
-   ```bash
-   dotnet restore
-   ```
+### Using VS Code / Cursor
 
-4. **بناء المشروع (اختياري - للتأكد من عدم وجود أخطاء):**
-   ```bash
-   dotnet build
-   ```
+* Open the project folder
+* Open Terminal
+* Run:
 
-5. **تشغيل التطبيق:**
-   ```bash
-   dotnet run
-   ```
+```bash
+dotnet run
+```
 
-### الطريقة الثانية: من VS Code أو Cursor
+### Using Visual Studio
 
-1. **افتح المجلد** `/Users/farhan/Desktop/CCC` في VS Code أو Cursor
-
-2. **افتح Terminal** داخل المحرر (Terminal → New Terminal)
-
-3. **اكتب الأمر:**
-   ```bash
-   dotnet run
-   ```
-
-### الطريقة الثالثة: من Visual Studio (إذا كان مثبت)
-
-1. افتح `ImageViewer.csproj` في Visual Studio
-2. اضغط F5 أو Run
+* Open `ImageViewer.csproj`
+* Press **F5** or **Run**
 
 ## Usage
 
-1. Click the "Upload Image" button
-2. Select an image file (JPG, PNG, etc.) from the file picker dialog
-3. The selected image will be displayed in both image frames side by side
-4. **Left Button**: Click to start/stop continuous pixelation effect
-5. **Right Button**: Click to apply pixelation effect once
+1. Click **Upload Image**
+2. Select an image file
+3. Image appears in both panels
+4. Use buttons to apply pixelation effects
 
-## Project Structure
+## Project Files
 
-- `Program.cs` - Application entry point
-- `App.xaml` / `App.xaml.cs` - Application configuration
-- `MainWindow.xaml` / `MainWindow.xaml.cs` - Main window UI and logic
-- `ImageViewer.csproj` - Project file with dependencies
-
-## Troubleshooting
-
-إذا واجهت مشاكل:
-
-1. **تأكد من تثبيت .NET 7 SDK:**
-   ```bash
-   dotnet --version
-   ```
-   يجب أن يظهر `7.x.x` أو أعلى
-
-2. **إذا لم يكن مثبت، حمّله من:**
-   https://dotnet.microsoft.com/download/dotnet/7.0
-
-3. **إذا كان هناك أخطاء في البناء:**
-   ```bash
-   dotnet clean
-   dotnet restore
-   dotnet build
-   ```
+* `Program.cs` – Entry point
+* `App.xaml` – App configuration
+* `MainWindow.xaml` – UI & logic
+* `ImageViewer.csproj` – Project settings
 
 ## Notes
 
-- The application uses async file loading for better performance
-- Image files are loaded using Avalonia's `Bitmap` class
-- The file picker is configured to work properly on macOS with appropriate file type filters
-- Pixelation effect is created by scaling images down and back up
+* Uses async image loading
+* Pixelation is done by scaling the image down and back up
+* Optimized for macOS
 
